@@ -1,3 +1,7 @@
 Welcome to the https://github.com/Cristie/blueocean-plugin[blueocean-plugin] Wiki.
 
+Security Vulnerability Public Notice
+
+There is a security vulnerability in one or more of https://github.com/jenkinsci/jenkins[jenkins] dependencies. Learn more, https://github.com/Cristie/jenkins/wiki[jenkins Wiki Home]. Subsequently, any and all development of this https://github.com/jenkinsci/blueocean-plugin[prototype] of https://github.com/Cristie/jenkins[jenkins] are affected.
+
 Copyright(c) Christine Sindelar. All Rights Reserved.
